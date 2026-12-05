@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: bofa-minigolf
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: bofa-minigolf
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: bofa-db
+          property: connectionString
+      - key: ADMIN_PASSWORD
+        generateValue: true
+
+databases:
+  - name: bofa-db
+    databaseName: bofa_db
+    user: bofa_db_user
+    plan: basic-256mb
+    region: frankfurt
+    postgresMajorVersion: "16"
+    diskSizeGB: 1
+    ipAllowList: []
