@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BoFa Minigolf – Winter-Edition · 13.02.2027 · Breitfeld</title>
+<meta name="description" content="BoFa – BurgerohneFaxxen. Minigolf Winter-Edition am 13.02.2027 im Breitfeld. Burger, Glühwein, Mojitos und ein optionales Minigolfturnier.">
+<meta property="og:title" content="BoFa Minigolf – Winter-Edition">
+<meta property="og:description" content="13.02.2027 · Breitfeld · Burger, Glühwein, Mojitos. Jetzt anmelden.">
+<meta name="theme-color" content="#D4FF3A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23fff' stroke='%230A0A0A' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="wrap topbar">
+  <span>BoFa — BurgerohneFaxxen</span>
+  <span class="hide-sm">Winter-Edition</span>
+  <a href="#anmelden">Anmelden ↓</a>
+</header>
+
+<main>
+  <section class="wrap hero" aria-labelledby="titel">
+    <span class="flake f1" aria-hidden="true">*</span>
+    <span class="flake f2" aria-hidden="true">*</span>
+    <span class="flake f3" aria-hidden="true">*</span>
+
+    <h1 id="titel" class="mega">
+      <span class="line">MINI</span>
+      <span class="line golf">G<span class="ball" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="sr">O</span>LF</span>
+    </h1>
+
+    <div class="sticker" aria-hidden="true">Ohne<br>Faxxen.<br>Mit<br>Schnee.</div>
+
+    <svg class="trail" viewBox="0 0 744 120" aria-hidden="true" preserveAspectRatio="none">
+      <path d="M 70 10 C 180 120, 300 -20, 420 60 S 600 110, 650 92" fill="none" stroke="#0A0A0A" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+      <ellipse cx="672" cy="96" rx="40" ry="12" fill="#0A0A0A"/>
+      <line x1="684" y1="94" x2="684" y2="8" stroke="#0A0A0A" stroke-width="3"/>
+      <path d="M 684 8 L 730 20 L 684 32 Z" fill="#FF5FA2" stroke="#0A0A0A" stroke-width="2"/>
+    </svg>
+
+    <div class="when">
+      <div class="date">13.02.27</div>
+      <div class="where"><span class="lbl">Wo?</span><span class="big">Breitfeld</span></div>
+    </div>
+
+    <ul class="pills" aria-label="Auf der Karte">
+      <li style="--r:-4deg">Burger</li>
+      <li style="--r:3deg">Glühwein</li>
+      <li style="--r:-2deg">Mojitos</li>
+    </ul>
+  </section>
+
+  <section class="wrap info" aria-label="Infos">
+    <div><span class="lbl">Datum</span><b>13.02.2027</b></div>
+    <div><span class="lbl">Ort</span><b>Breitfeld</b></div>
+    <div><span class="lbl">Food</span><b>Burger</b></div>
+    <div><span class="lbl">Drinks</span><b>Glühwein, Mojitos</b></div>
+  </section>
+
+  <section class="wrap turnier" aria-labelledby="turnier-h">
+    <h2 id="turnier-h"><span class="tag">+ Optional</span> Minigolfturnier</h2>
+    <p>Wer will, spielt um Ruhm und Ehre. Wer nicht will, isst einfach einen Burger mehr. Kreuz es bei der Anmeldung an.</p>
+  </section>
+
+  <section id="anmelden" class="anmelden" aria-labelledby="form-h">
+    <div class="wrap">
+      <h2 id="form-h" class="form-h">Anmelden</h2>
+      <p class="form-intro">Sag uns, wie viele ihr seid und welche Burger ihr wollt.</p>
+
+      <form id="form" novalidate>
+        <div class="grid2">
+          <label class="field">
+            <span class="lbl">Name</span>
+            <input name="name" type="text" autocomplete="name" required maxlength="120">
+          </label>
+          <label class="field">
+            <span class="lbl">E-Mail</span>
+            <input name="email" type="email" autocomplete="email" required maxlength="200">
+          </label>
+        </div>
+
+        <div class="grid3">
+          <label class="field">
+            <span class="lbl">Anzahl Personen</span>
+            <input name="personen" type="number" inputmode="numeric" min="1" max="10" value="1" required>
+          </label>
+          <label class="field">
+            <span class="lbl">Fleisch-Burger</span>
+            <input name="burger_fleisch" type="number" inputmode="numeric" min="0" max="10" value="1" required>
+          </label>
+          <label class="field">
+            <span class="lbl">Vegi-Burger</span>
+            <input name="burger_vegi" type="number" inputmode="numeric" min="0" max="10" value="0" required>
+          </label>
+        </div>
+        <p class="hint" id="burger-hint" aria-live="polite"></p>
+
+        <fieldset class="field">
+          <legend class="lbl">Minigolfturnier</legend>
+          <div class="toggle">
+            <input type="radio" id="t-ja" name="turnier" value="ja">
+            <label for="t-ja">Ja, wir spielen mit</label>
+            <input type="radio" id="t-nein" name="turnier" value="nein" checked>
+            <label for="t-nein">Nein, nur Plausch</label>
+          </div>
+        </fieldset>
+
+        <label class="field">
+          <span class="lbl">Bemerkung (optional)</span>
+          <textarea name="bemerkung" rows="3" maxlength="500"></textarea>
+        </label>
+
+        <label class="hp" aria-hidden="true">Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+
+        <button type="submit" class="btn">Anmelden</button>
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="done" id="done" hidden>
+        <div class="done-ball" aria-hidden="true"></div>
+        <h3>Eingelocht.</h3>
+        <p>Deine Anmeldung ist drin. Bis am 13.02.2027 im Breitfeld.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <span>BoFa — BurgerohneFaxxen</span>
+  <span>Putten bis die Finger frieren</span>
+</footer>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
